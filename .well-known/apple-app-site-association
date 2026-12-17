@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "8B75X3JLVJ.com.rupertduff.poloking2"
+        ],
+        "components": [
+          {
+            "/": "/join/"
+          }
+        ]
+      }
+    ]
+  }
+}
